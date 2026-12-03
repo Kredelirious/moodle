@@ -176,9 +176,9 @@ p.arrow_button {
     font-size: $font-size-sm;
     &:hover,
     &:focus {
-        background-color: $primary-light-background;
+        background-color: var(--#{$prefix}primary-bg-subtle);
         border-style: solid;
-        border-color: $primary;
-        color: $primary;
+        border-color: var(--#{$prefix}primary-border-subtle);
+        color: var(--#{$prefix}primary-text-emphasis);
     }
 }
